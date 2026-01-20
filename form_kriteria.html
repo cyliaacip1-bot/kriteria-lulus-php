@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html >
+    <head>
+        <title>Kriteria Lulus</title>
+    </head>
+
+    <body bgcolor="#FFFFFF">
+        <font color="#2F446D" size="4">
+            <h2 align="center">KRITERIA NILAI LULUS SMK</h2>
+            <form action="kriteria.php" method="post" >
+                <table align="center">
+                    <tr>
+                        <td>NAMA</td> 
+                        <td>:</td>
+                        <td><input type="text" name="nama" size="35" placeholder="Masukkan Nama Lengkap Anda" required/></td> 
+                    </tr>
+                    <tr>
+                        <td>NISN</td> 
+                        <td>:</td>
+                        <td><input type="text" name="nisn" size="35" placeholder="Masukkan Nisn" minlength="10" maxlength="10" pattern="[0-9]{10}" required/></td> 
+                    </tr>
+                    <tr>
+                        <td>B IND</td> 
+                        <td>:</td>
+                        <td><input type="text" name="bind" size="35" placeholder="Masukkan Nilai" required/></td> 
+                    </tr>
+                    <tr>
+                        <td>B ING</td> 
+                        <td>:</td>
+                        <td><input type="text" name="bing" size="35" placeholder="Masukkan Nilai" required/></td> 
+                    </tr>
+                    <tr>
+                        <td>MAT</td> 
+                        <td>:</td>
+                        <td><input type="text" name="mat" size="35" placeholder="Masukkan Nilai" required/></td> 
+                    </tr>
+                    <tr>
+                        <td>IPAS</td> 
+                        <td>:</td>
+                        <td><input type="text" name="ipas" size="35" placeholder="Masukkan Nilai" required/></td> 
+                    </tr>
+                    <tr>
+                        <td>DASKOM</td> 
+                        <td>:</td>
+                        <td><input type="text" name="daskom" size="35" placeholder="Masukkan Nilai" required/></td> 
+                    </tr>
+                </table>
+
+                <br>
+                <center>
+                <button type="submit">PROSES</button>
+                </center>
+            </form>
+        </font>
+    </body>
+</html>
